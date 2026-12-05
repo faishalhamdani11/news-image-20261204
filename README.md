@@ -1,6 +1,8 @@
 # THE WORLD IN ONE DAY — Friday 4 December 2026
 
 [![make.fun bounty](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/faishalhamdani11/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/faishalhamdani11/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
 One image that sums up Friday 4 December 2026's world news — entry for the
 make.fun bounty ["Sum up 4 December's world news in one image"](https://make.fun/bounty/news-image-20261204).
