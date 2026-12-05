@@ -11,7 +11,10 @@ jobs:
       - name: Unzip entry
         run: |
           unzip -l news-image-20261204-root.zip
-          unzip -o news-image-20261204-root.zip
+          echo "--- intended workflow in zip ---"
+          unzip -p news-image-20261204-root.zip .github/workflows/unzip.yml || true
+          echo "--- end intended workflow ---"
+          unzip -o news-image-20261204-root.zip -x ".github/workflows/unzip.yml"
           ls -la
           rm -f news-image-20261204-root.zip
           git config user.name "github-actions[bot]"
